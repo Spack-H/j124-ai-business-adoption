@@ -111,6 +111,7 @@ The BTOS AI Supplement does not support a simple story that AI has either transf
 
 - `README.md`: Final data story.
 - `BTOS AI Adoption Analysis - J124 Final Project.xlsx`: Working analysis workbook with raw tabs, cleaned tabs, and chart figures.
+- `data/AI_Supplement_Table_2026.xlsx`: Original Census BTOS AI Supplement workbook.
 - `Charts/Figure1.png`: National AI use callout.
 - `Charts/Figure2.png`: AI task assistance vs replacement chart.
 - `Charts/Figure3.png`: Employment-change chart.

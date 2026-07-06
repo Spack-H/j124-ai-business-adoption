@@ -4,7 +4,7 @@
 
 Artificial intelligence is often discussed as if it has already transformed every workplace. But the U.S. Census Bureau’s Business Trends and Outlook Survey tells a more careful story. In the 2026 AI Supplement, fewer than one in five U.S. employer businesses reported using AI in any business function during the previous two weeks. Adoption was much higher in information, professional services, education, finance, and larger firms than in many other parts of the economy. And among businesses that did use AI, the survey suggests AI was more often used to supplement employee tasks than to perform tasks previously done by employees.
 
-This project asks: **How widespread is AI adoption among U.S. employer businesses, which kinds of businesses are using it most, and what does the data suggest about whether AI is assisting workers or replacing work?**
+This project navigates: **How widespread is AI adoption among U.S. employer businesses, which kinds of businesses are using it most, and what does the data suggest about whether AI is assisting workers or replacing work?**
 
 ## Summary of findings
 
